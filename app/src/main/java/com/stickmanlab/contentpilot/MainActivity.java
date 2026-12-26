@@ -102,7 +102,7 @@ public class MainActivity extends Activity {
         return n;
     }
     void extractAndImport(Uri uri){
-        String archiveName=displayName(uri);
+        String archiveName=uri.getLastPathSegment();
         String folderName=safeFolderName(archiveName)+"_"+System.currentTimeMillis();
         File destination=new File(extractedRoot(),folderName);
         int entries=0; long total=0;
