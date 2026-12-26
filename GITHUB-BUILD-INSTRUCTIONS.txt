@@ -1,0 +1,18 @@
+CONTENTPILOT ANDROID APK - GITHUB BUILD
+
+1. Extract this ZIP on your device.
+2. Upload ALL files and folders inside it to the ROOT of your GitHub repository.
+   IMPORTANT: Do not upload the outer ContentPilot-Android-GitHub folder itself.
+   The repository root must directly contain: app, .github, build.gradle, settings.gradle.
+3. Make sure the hidden .github folder and build-apk.yml are uploaded.
+4. Open the repository -> Actions.
+5. Select "Build ContentPilot APK".
+6. Tap "Run workflow", choose main, and confirm.
+7. Wait for a green check.
+8. Open the successful run and download artifact "ContentPilot-debug-apk".
+9. Extract that downloaded artifact ZIP. Install app-debug.apk.
+
+If the workflow is missing, check that this exact path exists in GitHub:
+.github/workflows/build-apk.yml
+
+This produces a debug APK for installation/testing. It is not a Play Store release.
