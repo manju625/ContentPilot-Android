@@ -116,7 +116,7 @@ public class MainActivity extends Activity {
                 while((e=zis.getNextEntry())!=null){
                     entries++;
                     if(entries>3000)throw new IOException("ZIP has too many files (limit 3000).");
-                    String entryName=e.getName().replace('\\\\','/');
+                    String entryName=e.getName().replace('\\','/');                 
                     if(entryName.startsWith("/")||entryName.contains("../")||entryName.equals("..")||entryName.contains(":"))
                         throw new IOException("Unsafe path found in ZIP. Import stopped.");
                     File outFile=new File(destination,entryName);
